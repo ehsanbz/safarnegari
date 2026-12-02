@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>برنامه سفر زمستانی روسیه | مسکو و مورمانسک</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="trip.js"></script>
+</head>
+<body><main class="wrap">
+<header class="hero"><h1>برنامه سفر زمستانی روسیه</h1>
+<p>جمعه ۹ تا جمعه ۱۶ بهمن ۱۴۰۵ · ۲۹ ژانویه تا ۵ فوریهٔ ۲۰۲۷</p>
+<p>موزه‌ها و متروی مسکو، زمستان مورمانسک و یک شب در لاپلند برای رصد شفق قطبی</p>
+<p class="route">Moscow → Murmansk → Lapland</p></header>
+<nav aria-label="بخش‌های راهنمای سفر"><a href="#overview">خلاصه</a><a href="#today">امروز</a><a href="#weather">هوا</a><a href="#map">نقشه</a><a href="#days">برنامه</a><a href="#actual">گزارش سفر</a><a href="#expenses">هزینه‌ها</a><a href="#money">پول</a><a href="#plan-b">برنامه جایگزین</a><a href="#packing">چک‌لیست</a><a href="#russian">روسی</a><a href="#emergency">اضطراری</a></nav>
+<section class="card" id="overview"><h2>خلاصه</h2>
+<p>سفر با پژمان نوروزی و علی آردم، از شهرگردی و موزه‌های مسکو تا بازدید از مورمانسک و گشت شبانهٔ شفق قطبی.</p>
+<div class="stats"><div><strong>۹ تا ۱۶ بهمن</strong>تاریخ سفر</div><div><strong>۱٬۹۵۰ دلار</strong>هزینهٔ پایه</div><div><strong>۲۵ آذر ۱۴۰۵</strong>مهلت ثبت‌نام و پرداخت اول</div></div>
+<p class="notice">برای ثبت‌نام با پژمان نوروزی یا علی آردم هماهنگ کنید. بروشور پرداخت بخش اول هزینهٔ دلاری و مبلغ ریالی مربوط به بلیت پرواز را ذکر کرده است. مبلغ دقیق پرداخت اول و شرایط لغو را از برگزارکنندگان بپرسید.</p></section>
+<section class="card" id="today"><h2>برنامه امروز</h2><p id="today-status"></p><label>روز سفر <select id="day-select"></select></label><p id="day-status"></p><a href="#days">برنامهٔ مقصدها</a></section>
+<section class="card" id="weather"><h2>وضعیت آب‌وهوا</h2><p>پیش‌بینی روزهای سفر به‌محض ورود آن‌ها به بازهٔ ۱۶روزه در دسترس است. تا آن زمان می‌توانید همان بازه را در سه سال گذشته مقایسه کنید.</p>
+<div class="controls"><label>شهر <select id="weather-city"><option value="moscow">مسکو</option><option value="murmansk">مورمانسک</option></select></label><button id="weather-load" type="button">نمایش یا به‌روزرسانی</button></div><p id="weather-status" role="status"></p><div id="weather-results" class="table-wrap" hidden></div>
+<p class="small">داده‌ها از <a href="https://open-meteo.com/en/docs">Open-Meteo</a> و <a href="https://open-meteo.com/en/docs/historical-weather-api">آرشیو آن</a> می‌آیند. آرشیو مدل‌محور است. شرایط شهر جایگزین وضعیت محل رصد شفق نیست.</p></section>
+<section class="card" id="map"><h2>نقشهٔ تعاملی مسیر</h2><p>مسیر بین شهرها شماتیک است. مختصات اقامتگاه لاپلند در بروشور نیامده است.</p><div class="map-shell"><div id="tripMap" aria-label="نقشه مسکو و مورمانسک"></div><div class="map-side" id="map-places"></div></div></section>
+<section class="card" id="days"><h2>برنامه سفر</h2><p class="notice">بروشور برنامه را بر اساس مقصد معرفی می‌کند. ترتیب بازدیدها، ساعت پروازها و تاریخ شب اقامت در ایگلو را از برگزارکنندگان بگیرید.</p>
+<article class="day"><h3>مسکو</h3><ul><li>میدان سرخ، کلیسای کازان و خیابان آربات</li><li>ایستگاه‌های دیدنی مترو، موزهٔ فضانوردی و گالری ترتیاکوف</li><li>اقامت در هتل پنج‌ستارهٔ مونارک</li></ul></article>
+<article class="day"><h3>مورمانسک</h3><ul><li>شهرگردی، یادبود آلیوشا و بازدید از یخ‌شکن هسته‌ای لنین</li><li>پارک هاسکی، آشنایی با زندگی مردم سامی و اسنوموبیل‌سواری</li><li>اقامت در هتل چهارستارهٔ آزیموت</li></ul></article>
+<article class="day"><h3>لاپلند و شفق قطبی</h3><p>یک شب اقامت در ایگلوی مدرن و گشت ویژهٔ رصد شفق. دیدن شفق به پوشش ابر و فعالیت شفق بستگی دارد.</p></article>
+<article class="day"><h3>برنامه‌های اختیاری</h3><ul><li>آیس‌فلوتینگ، شناوری در آب یخ‌زده</li><li>گشت روستای ساحلی تریبِرکا و ساحل «تخم اژدها»</li></ul></article></section>
+<section class="card" id="actual"><h2>آنچه واقعاً رخ داد</h2><p>بعد از هر روز، تغییر برنامه، هوایی که تجربه کردید و خرج واقعی را ثبت کنید. متن پس از ذخیره در همین مرورگر قابل مرور است.</p><form id="journal"><label>روز <select id="journal-day"></select></label><label>برنامهٔ اجراشده و یادداشت‌ها <textarea id="journal-text" rows="4" placeholder="بازدیدها، تغییر مسیر، وضعیت هوا یا هزینهٔ واقعی"></textarea></label><button type="submit">ذخیرهٔ یادداشت</button> <output id="journal-status" aria-live="polite"></output></form><div id="saved-journal"></div></section>
+<section class="card" id="expenses"><h2>هزینه‌های سفر</h2>
+<p><strong>هزینهٔ پایه ۱٬۹۵۰ دلار</strong> شامل هتل‌های معرفی‌شده، پرواز داخلی مسکو–مورمانسک، ورودی‌ها و رفت‌وآمدهای برنامه است.</p><p>ویزا، بلیت رفت‌وبرگشت ایران و روسیه، غذا، برنامه‌های اختیاری و خرید شخصی جداگانه پرداخت می‌شوند. برآورد بروشور برای هر وعدهٔ غذا ۱۵ دلار است.</p>
+<form id="budget"><div class="fields">
+<label>ویزا به دلار <input name="visa" inputmode="decimal"></label><label>پرواز بین‌المللی به دلار <input name="flight" inputmode="decimal"></label><label>تعداد وعده‌ها <input name="meals" inputmode="numeric"></label><label>فعالیت‌های اختیاری و خرید به دلار <input name="extras" inputmode="decimal"></label>
+</div><p><strong id="budget-total"></strong></p><p class="small">جمع فقط مبالغ واردشده را به هزینهٔ پایه اضافه می‌کند.</p></form></section>
+<section class="card" id="money"><h2>پول و تبدیل ارز</h2><p>برای برآورد روبل، نرخ پیشنهادی صرافی یا نرخ پرداخت خود را وارد کنید.</p><form id="currency" class="controls"><label>مبلغ به دلار <input name="usd" inputmode="decimal"></label><label>روبل برای هر دلار <input name="rate" inputmode="decimal"></label><output id="currency-result" aria-live="polite"></output></form></section>
+<section class="card" id="plan-b"><h2>برنامهٔ جایگزین</h2><ul><li><strong>مسکو، برف یا باد شدید</strong> بازدیدهای سرپوشیده مانند گالری ترتیاکوف یا موزهٔ فضانوردی را با هماهنگی گروه جلو بیندازید.</li><li><strong>مورمانسک، لغو گشت فضای باز</strong> دربارهٔ جابه‌جایی زمان گشت یا بازدید سرپوشیده از یخ‌شکن لنین، در صورت امکان ورود، با گروه هماهنگ کنید.</li><li><strong>آسمان ابری در شب شفق</strong> از برگزارکننده دربارهٔ تغییر ساعت یا شب رصد و شرایط لغو بپرسید.</li><li><strong>لغو تریبِرکا یا آیس‌فلوتینگ</strong> برای برنامهٔ جایگزین شهری و شرایط هزینهٔ فعالیت اختیاری با برگزارکننده هماهنگ کنید.</li></ul></section>
+<section class="card" id="packing"><h2>چک‌لیست سفر زمستانی</h2><p>تیک‌ها در همین مرورگر ذخیره می‌شوند.</p><label>نوع بار <select id="packing-mode"><option value="all">همهٔ موارد</option><option value="cabin">بار کابین</option><option value="hold">چمدان تحویلی پیشنهادی</option></select></label><p id="packing-progress" aria-live="polite"></p><div class="checks" id="packing-list"></div><p class="small">تقسیم‌بندی برای برنامه‌ریزی است. مقررات شرکت هواپیمایی را جداگانه بررسی کنید.</p></section>
+<section class="card" id="russian"><h2>روسی کاربردی سفر</h2><label>جست‌وجوی عبارت فارسی یا روسی <input type="search" id="phrase-search" placeholder="مثلاً هتل"></label><div class="table-wrap"><table><thead><tr><th>معنی</th><th>روسی</th><th>تلفظ تقریبی</th></tr></thead><tbody id="phrase-list"></tbody></table></div><p>اعداد پرکاربرد: ۱ один، ۲ два، ۳ три، ۵ пять، ۱۰ десять، ۱۰۰ сто</p></section>
+<section class="card" id="emergency"><h2>اضطراری</h2><p>شمارهٔ عمومی خدمات اضطراری روسیه <a href="tel:112"><strong>۱۱۲</strong></a> است. <a href="https://mchs.gov.ru/deyatelnost/bezopasnost-grazhdan/kak-pravilno-vyzvat-skoruyu_5">وزارت شرایط اضطراری روسیه</a></p><h3>کارت اضطراری شخصی</h3><p>اطلاعات در همین مرورگر ذخیره می‌شوند. روی دستگاه مشترک، پس از استفاده کارت را پاک کنید.</p><form id="emergency-card"><div class="fields"><label>نام <input name="traveler"></label><label>تماس اضطراری <input name="contact" type="tel"></label><label>نام یا نشانی هتل <input name="hotel"></label><label>نکتهٔ پزشکی ضروری <input name="medical"></label></div><button type="submit">ذخیره روی این دستگاه</button> <button type="button" id="clear-card">پاک کردن کارت</button> <output id="emergency-status" aria-live="polite"></output></form></section>
+<footer class="small"><p>اطلاعات برنامه و هزینه از بروشور سفر زمستانی مسکو–مورمانسک است. <a href="https://ehsanbz.github.io/safar-checklist/mexico-itinerary.html">راهنمای سفر مکزیک</a> · <a href="https://ehsanbz.github.io/safar-checklist/">چک‌لیست همراه</a></p></footer>
+</main></body></html>
